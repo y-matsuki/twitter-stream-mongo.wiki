@@ -1,5 +1,5 @@
 ```javascript
-// Tweetを降順に日付の並べる
+// Tweetを日付の降順に並べる
 db.getCollection('tweet').find(
   {},
   {'user.screen_name':1,text:1,created_at:1,_id:0}
